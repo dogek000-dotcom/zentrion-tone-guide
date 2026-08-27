@@ -3,9 +3,187 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zentrion 문체 가이드 — 그록에게 이렇게 지시하세요</title>
+  <title>Zentrion 문체 가이드</title>
+  <style>
+    :root { --bg:#f3efe6; --paper:#fffdf8; --ink:#1c1917; --line:#e4dccf; --navy:#0f172a; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:"Noto Sans KR","Apple SD Gothic Neo",sans-serif; line-height:1.65; font-size:16.5px; }
+    .wrap { max-width:900px; margin:0 auto; padding:20px 16px 72px; }
+    .fs-btn { display:block; width:100%; background:#4f46e5; color:#fff; font-size:16px; font-weight:700; padding:14px 28px; border-radius:10px; border:none; cursor:pointer; box-shadow:0 4px 12px rgba(79,70,229,.3); margin-bottom:18px; }
+    header.top { background:var(--navy); color:#fff; border-radius:16px; padding:28px; }
+    .badge { display:inline-block; background:#4f46e5; color:#fff; font-size:12px; font-weight:700; padding:5px 10px; border-radius:999px; margin-bottom:12px; }
+    header.top h1 { margin:0 0 10px; font-size:28px; line-height:1.28; }
+    .meta { color:#cbd5e1; font-size:13.5px; }
+    .hero { margin:18px 0; background:#fff; border-left:6px solid #4f46e5; border-radius:0 14px 14px 0; padding:18px 20px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:22px; margin:16px 0; }
+    .card h2 { margin:0 0 14px; font-size:20px; display:flex; gap:10px; align-items:center; }
+    .num { width:28px; height:28px; border-radius:8px; background:#0f172a; color:#fff; font-size:13px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; }
+    p { margin:0 0 12px; }
+    .box { border-radius:12px; padding:14px 16px; margin:12px 0; border:1px solid; }
+    .info { background:#eff6ff; border-color:#93c5fd; color:#1e3a8a; }
+    .ok { background:#ecfdf3; border-color:#86efac; color:#166534; }
+    .warn { background:#fef2f2; border-color:#fecaca; color:#991b1b; }
+    .note { background:#fff7ed; border-color:#fdba74; color:#9a3412; }
+    .table-wrap { overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:10px; }
+    table { width:100%; border-collapse:collapse; min-width:620px; font-size:14.5px; }
+    th { background:#0f172a; color:#fff; text-align:left; padding:10px 12px; }
+    td { padding:10px 12px; border-top:1px solid var(--line); vertical-align:top; }
+    tr:nth-child(even) td { background:#faf6ef; }
+    .do,.dont { margin:8px 0 0; padding:0; list-style:none; }
+    .do li,.dont li { position:relative; padding:8px 10px 8px 36px; margin:6px 0; border-radius:10px; }
+    .do li { background:#ecfdf3; color:#14532d; }
+    .dont li { background:#fef2f2; color:#7f1d1d; }
+    .do li:before { content:"\25cb"; position:absolute; left:12px; font-weight:800; }
+    .dont li:before { content:"\00d7"; position:absolute; left:12px; font-weight:800; }
+    pre.prompt { white-space:pre-wrap; word-break:break-word; background:#0f172a; color:#e2e8f0; border-radius:12px; padding:16px; font-size:13.3px; line-height:1.62; }
+    .toolbar { display:flex; justify-content:flex-end; margin-bottom:8px; }
+    .copy { background:#4f46e5; color:#fff; border:0; border-radius:8px; padding:8px 12px; font-weight:700; cursor:pointer; font-size:13px; }
+    .pair { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    @media (max-width:720px) { .pair { grid-template-columns:1fr; } header.top h1 { font-size:24px; } }
+    .bad { background:#fef2f2; border:1px solid #fecaca; color:#7f1d1d; border-radius:12px; padding:12px 14px; font-size:14.5px; }
+    .good { background:#ecfdf3; border:1px solid #86efac; color:#14532d; border-radius:12px; padding:12px 14px; font-size:14.5px; }
+    .label { font-size:12px; font-weight:800; margin-bottom:8px; display:block; }
+    .foot { margin-top:22px; background:#0f172a; color:#e2e8f0; border-radius:16px; padding:22px; }
+    .disc { margin-top:12px; color:#94a3b8; font-size:13px; }
+  </style>
 </head>
 <body>
-<p>placeholder</p>
+  <div class="wrap">
+    <button class="fs-btn" type="button" id="fsBtn">전체화면으로 보기</button>
+    <header class="top">
+      <div class="badge">ZENTRION · TONE GUIDE</div>
+      <h1>그록에게는 “래요체”가 아니라<br>“회의 끝난 선배 톤”을 시키세요</h1>
+      <div class="meta">@ZentrionGlobal · 트윗 + 워드프레스 공통 · 2026.08.27</div>
+    </header>
+    <div class="hero"><strong>한 줄.</strong> “뉴닉처럼, 친근하게”만 말하면 그록은 소문체(래요/대요)로 도망갑니다. <strong>해요체로 단정하고, 숫자는 앞에, 은유는 글당 하나, 근거는 짧게</strong>라고 못 박아야 회사답게 읽힙니다.</div>
+    <section class="card">
+      <h2><span class="num">1</span>지금 글이 어색한 이유</h2>
+      <p>최근 글은 딱딱함을 피하려다 <strong>전보체 + 암호 은유 + 래요체</strong>가 겹쳤습니다. 사람이 설명하는 느낌이 아니라 옆에서 들은 이야기를 옮기는 느낌이 됩니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>현재 문장</th><th>독자 인상</th><th>문제</th></tr></thead><tbody>
+      <tr><td>이름이 울트라래요</td><td>누가 그러던데?</td><td>데이터 플랫폼이 소문을 옮김</td></tr>
+      <tr><td>층을 줄일 수 있대요</td><td>확신이 없음</td><td>출처가 문장 밖에 남음</td></tr>
+      <tr><td>망이 패키지에 앉았다</td><td>멋진데 무슨 말이지?</td><td>은유가 설명을 대체함</td></tr>
+      <tr><td>칸이 열린다 / 장이 줄어든다</td><td>내부 은어</td><td>처음 보는 사람은 번역이 필요함</td></tr>
+      </tbody></table></div>
+      <div class="info box">워드프레스 제목도 트윗과 같은 압축체입니다. 트윗만 고치는 게 아니라 <strong>글 전체의 말하는 사람</strong>을 다시 정해야 합니다.</div>
+    </section>
+    <section class="card">
+      <h2><span class="num">2</span>친근함의 정체 — 래요체가 아닙니다</h2>
+      <div class="table-wrap"><table><thead><tr><th>말투</th><th>예</th><th>느낌</th><th>Zentrion</th></tr></thead><tbody>
+      <tr><td><strong>해요체</strong></td><td>층을 줄이는 안이 나와 있어요</td><td>똑똑한 사람이 설명</td><td>기본값</td></tr>
+      <tr><td>합니다체</td><td>층을 축소할 수 있습니다</td><td>보도자료</td><td>요약·주의문에만</td></tr>
+      <tr><td>래요체</td><td>층을 줄일 수 있대요</td><td>복도 가십</td><td>금지</td></tr>
+      <tr><td>해체</td><td>층 줄인대</td><td>단톡방</td><td>금지</td></tr>
+      <tr><td>전보체</td><td>장이 줄어든다</td><td>헤드라인</td><td>제목·첫 줄만</td></tr>
+      </tbody></table></div>
+      <div class="note box">“뉴신”은 맥락상 <strong>뉴닉(Newneek)</strong>일 가능성이 큽니다. 뉴닉이 잘 쓰는 건 래요체가 아니라 <strong>해요체 + 바로 풀리는 비유 + 한 발 더 깊은 맥락</strong>입니다.</div>
+    </section>
+    <section class="card">
+      <h2><span class="num">3</span>뉴닉에서 가져올 것 / 버릴 것</h2>
+      <ul class="do">
+        <li>종결은 <strong>예요 / 어요 / 죠 / 게요</strong>.</li>
+        <li>어려운 말은 나오자마자 한 줄로 풀어 줍니다. “HBM은 GPU 옆에 쌓는 고속 메모리예요.”</li>
+        <li>질문으로 호흡을 바꿉니다. “왜 더 빠른 칩이 층을 낮출까요?”</li>
+        <li>핵심은 앞에, 배경은 뒤에 둡니다.</li>
+      </ul>
+      <ul class="dont">
+        <li>고슴이, ㅋㅋ, 과한 이모지, 유행어 남발.</li>
+        <li>“~래요 / ~대요”로 책임을 흘리기.</li>
+        <li>“혁신적인 솔루션을 제공합니다” 같은 홍보 문장.</li>
+        <li>칸, 뚝깍, 장, 자리를 한 문단에 같이 쓰기.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2><span class="num">4</span>Zentrion 음성</h2>
+      <div class="ok box"><strong>페르소나.</strong> 반도체·AI 인프라를 오래 본 선배가, 회의가 끝난 뒤 커피 한 잔 놓고 설명하는 말투. 반말은 안 합니다. 보도자료도 안 됩니다. 소문을 옮기지도 않습니다. <strong>본 것을 쉽게 단정</strong>합니다.</div>
+    </section>
+    <section class="card">
+      <h2><span class="num">5</span>그록에 붙여넣을 시스템 지시</h2>
+      <div class="toolbar"><button class="copy" type="button" onclick="copyBlock('sys')">지시문 복사</button></div>
+      <pre class="prompt" id="sys">너는 Zentrion 전속 에디터다. 한국어로만 쓠다.
+
+독자: 반도체·AI 인프라·공급망을 보는 실무자와 투자자.
+목소리: 회의 끝난 뒤 설명하는 똑똑한 선배. 친근하지만 가볍지 않다.
+종결어미: 해요체만 사용. 예요, 어요, 죠, 게요.
+숫자는 문장 앞쪽에 둔다. 출처는 한 덩어리로 짧게 밝힌다.
+한 글의 메시지는 하나다.
+
+절대 금지:
+- 래요, 대요, 거래요, 한대요, 닭니다, 거라네요
+- 합니다체 남발 (요약문·주의문에만 허용)
+- 반말, ㅋㅋ, ㅎㅎ, 과한 이모지
+- 칸/뚝깍/장/자리 같은 은유를 설명 없이 반복
+- 한 글에 비유 2개 이상
+- 확인되지 않은 숫자를 단정
+
+구조:
+1) 첫 문장 = 결론.
+2) 둘째 = 왜 그런지, 쉬운 말로.
+3) 셋째 = 숫자와 출처.
+4) 본문 = 선택지가 갈리는 지점만.
+5) 마지막 = 남는 질문 하나. 질문도 해요체.
+
+트윗(X): 3~5문장. 링크 1개.
+워드프레스: 제목은 짧고 구체적으로. 리드 3~4문장 후 소제목. 표로 숫자 비교.
+
+출력 전 검사:
+- 래요/대요가 있으면 다시 쓠다.
+- 첫 문장만 읽어도 주장이 보이는가.
+- 회사 계정으로 올려도 가벼운가? 가벼다면 한 톤 올린다.</pre>
+    </section>
+    <section class="card">
+      <h2><span class="num">6</span>같은 소재, 말만 바꾸기</h2>
+      <div class="pair">
+        <div class="bad"><span class="label">지금 · 래요체</span>울트라가 덜 붙인다 이름이 울트라래요.<br>근데 옆에 붙는 기억장치 층은 줄일 수 있대요.</div>
+        <div class="good"><span class="label">목표 · 해요체 + 단정</span>울트라인데, 옆에 붙는 HBM 층은 오히려 낮아질 수 있어요.<br>TrendForce 기준으로 출발점은 12층 HBM4e였고, 8층 안도 아직 테이블 위에 있어요. 공식 확정은 아닙니다.</div>
+      </div>
+    </section>
+    <section class="card">
+      <h2><span class="num">7</span>템플릿</h2>
+      <pre class="prompt">주제: Rubin Ultra HBM 층수 하향 검토.
+형식: X 포스트 1개.
+필수 숫자: 12층 HBM4e → 8층 안 검토, 공식 미확정, TrendForce 2026-08-04.
+각도: 성능 후퇴가 아니라 공급 제약.
+말투: 시스템 지시 그대로. 래요체 쓰면 처음부터 다시.</pre>
+    </section>
+    <section class="card">
+      <h2><span class="num">8</span>그록이 미끄러질 때</h2>
+      <ul class="do">
+        <li>래요/대요를 전부 지우고 해요체로 다시 써. 책임은 글쓤이에게 남겨.</li>
+        <li>첫 문장만 남기고 다시 시작. 결론이 안 보이면 실패야.</li>
+        <li>은유는 하나만. 그 다음 문장에서 숫자로 풀어.</li>
+        <li>회사 계정이야. 단톡방 말투면 다시.</li>
+      </ul>
+    </section>
+    <div class="warn box"><strong>주의.</strong> 친근함을 높이면 미확정 사양을 단정할 때 신뢰가 무너집니다. 층수·양산 일정·마진처럼 숫자가 움직이는 소재는 <strong>출처 + 미확정 표시</strong>를 문장 안에 남기세요.</div>
+    <div class="foot">
+      <h2>정리</h2>
+      <p>그록에게 필요한 지시는 “뉴닉처럼 써”가 아닙니다. <strong>해요체로 단정하고, 소문체를 금하며, 은유는 하나, 숫자는 앞</strong>이라는 네 줄입니다.</p>
+      <div class="disc">이 페이지는 브라우저에서 바로 열리도록 GitHub에 올린 문체 가이드입니다. Before/After는 문체 교정 예시이며 공식 사양이 아닙니다.</div>
+    </div>
+  </div>
+  <script>
+    (function(){
+      var btn=document.getElementById('fsBtn');
+      if(!btn) return;
+      btn.addEventListener('click', function(){
+        var root=document.documentElement;
+        try{
+          if(document.fullscreenElement){ document.exitFullscreen(); btn.textContent='전체화면으로 보기'; return; }
+          var req=root.requestFullscreen||root.webkitRequestFullscreen||root.msRequestFullscreen;
+          if(!req){ btn.textContent='전체화면 불가 — 이 화면에서 스크롤하세요'; return; }
+          Promise.resolve(req.call(root)).catch(function(){ btn.textContent='전체화면 불가 — 이 화면에서 스크롤하세요'; });
+        }catch(e){ btn.textContent='전체화면 불가 — 이 화면에서 스크롤하세요'; }
+      });
+    })();
+    function copyBlock(id){
+      var el=document.getElementById(id);
+      if(!el) return;
+      navigator.clipboard.writeText(el.innerText).then(function(){
+        var buttons=document.querySelectorAll('.copy');
+        buttons.forEach(function(b){ var prev=b.textContent; b.textContent='복사됨'; setTimeout(function(){ b.textContent=prev; },1200); });
+      });
+    }
+  </script>
 </body>
 </html>
